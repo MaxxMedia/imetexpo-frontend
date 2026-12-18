@@ -28,7 +28,7 @@ export default function WhenAndWherePage() {
         {
           title: 'Opening Hours',
           description:
-            '13 May 2027: 10:00–18:00. 14 May 2027: 10:00–18:00. 15 May 2027: 10:00–16:00. Arrive early on opening day for registration.',
+            '13 May 2027: 10:00–18:00. 14 May 2027: 10:00–18:00. 15 May 2027: 10:00–18:00. Arrive early on opening day for registration.',
           icon: '/images/partnership_41fd66a951.webp',
           fallbackIcon: '🕙',
         },
@@ -86,7 +86,7 @@ export default function WhenAndWherePage() {
         {
           title: '15 May 2027',
           description:
-            'Final day. Exhibition open 10:00–16:00. Close remaining meetings and collect brochures before an earlier finish.',
+            'Final day. Exhibition open 10:00–18:00. Close remaining meetings and collect brochures before an earlier finish.',
           image: '/images/photo-1511578314322-379afb476865.webp',
           fallbackIcon: '3️⃣',
           buttonText: 'Contact Us',
@@ -104,7 +104,7 @@ export default function WhenAndWherePage() {
         {
           question: 'What are the daily opening hours?',
           answer:
-            '13 May 2027: 10:00–18:00. 14 May 2027: 10:00–18:00. 15 May 2027: 10:00–16:00. Please check on-site notices for any session-specific timings.',
+            '13 May 2027: 10:00–18:00. 14 May 2027: 10:00–18:00. 15 May 2027: 10:00–18:00. Please check on-site notices for any session-specific timings.',
         },
         {
           question: 'Where is the Auto Cluster Exhibition Center?',

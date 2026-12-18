@@ -35,7 +35,7 @@ export default function VisitorGuidelinesPage() {
         {
           title: 'Opening Hours',
           description:
-            'The exhibition is open 13 May 10:00–18:00, 14 May 10:00–18:00, and 15 May 10:00–16:00. Last entry is typically 30 minutes before close.',
+            'The exhibition is open 13 May 10:00–18:00, 14 May 10:00–18:00, and 15 May 10:00–18:00. Last entry is typically 30 minutes before close.',
           icon: '/images/meeting_3e0de9e870.webp',
           fallbackIcon: '🕐',
         },

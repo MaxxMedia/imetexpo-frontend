@@ -199,7 +199,7 @@ export function buildPageSchema(key: string) {
       description:
         'International exhibition for metrology, precision measurement, inspection, 3D scanning, quality control and calibration technology.',
       startDate: '2027-05-13T10:00:00+05:30',
-      endDate: '2027-05-15T16:00:00+05:30',
+      endDate: '2027-05-15T18:00:00+05:30',
       eventStatus: 'https://schema.org/EventScheduled',
       eventAttendanceMode:
         'https://schema.org/OfflineEventAttendanceMode',
