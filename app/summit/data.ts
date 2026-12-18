@@ -348,7 +348,7 @@ export const programData: DayProgram[] = [
       },
 
       {
-        time: '16:00 – 16:00',
+        time: '16:00 – 16:30',
         title:
           'Technical Session 8 : Standards, Compliance & Quality Infrastructure',
         description: 'Session Topics:',
